@@ -2,7 +2,7 @@
 
 We study how general-purpose AI agents perceive, reason, and act in physical and digital worlds.
 
-![Animated observations and actions connect a general-purpose agent with physical machines and sensors, and with digital environments including simulation, operating systems, web apps, and coding CLIs.](https://raw.githubusercontent.com/Phygital-AI/.github/main/profile/physical-digital-flow.gif)
+![Observations and actions flow between a general-purpose agent and two worlds. The physical side shows drones, robot dogs, humanoids and other forms such as a car, a Microduck biped and a smart home. The digital side shows simulation, operating systems, web and apps, and coding CLIs.](https://raw.githubusercontent.com/Phygital-AI/.github/main/profile/agent-world-flow.gif)
 
 - [Agentic World Simulation & Mapping](https://github.com/Phygital-AI/agentic-world-simulation-and-mapping) explores spatial maps and world models.
 - [Flying Agent](https://github.com/Phygital-AI/Flying-Agent) explores embodied AI through flight.
