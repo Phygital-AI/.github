@@ -2,7 +2,7 @@
 
 We study how general-purpose AI agents perceive, reason, and act in physical and digital worlds.
 
-![An animated path connects drones, robot dogs, humanoids and vehicles with simulators, operating systems and the web](https://raw.githubusercontent.com/Phygital-AI/.github/main/profile/physical-digital.gif)
+![A drone takes off, passes waypoints and lands while its route and telemetry update in a simulation and console](https://raw.githubusercontent.com/Phygital-AI/.github/main/profile/flight-and-simulation.gif)
 
 - [Agentic World Simulation & Mapping](https://github.com/Phygital-AI/agentic-world-simulation-and-mapping) explores spatial maps and world models.
 - [Flying Agent](https://github.com/Phygital-AI/Flying-Agent) explores embodied AI through flight.
